@@ -1,0 +1,67 @@
+This website will be developed as a semester community health project. The structure directly reflects the assignment requirements and presents the information in a concise, accessible format while minimizing unnecessary pages.
+
+Page 1: Home / Community Overview
+
+This page will introduce the community and define who is included. It will describe key community characteristics such as population diversity, geographic region, and general strengths and challenges. The purpose of the website and the focus of the community health project will be clearly stated.
+
+Assignment areas covered:
+
+Definition of community
+
+Community characteristics
+
+Page 2: Community Needs, Assets, & Stakeholders
+
+This page will outline the identified needs of the community, including physical, environmental, and social factors. It will explain how these needs were identified through organizational resources and community input. The page will also identify community assets, gatekeepers, and stakeholders, highlighting existing organizations, programs, and individuals that support the community.
+
+Assignment areas covered:
+
+Community needs and how they were identified
+
+Community assets
+
+Gatekeepers and stakeholders
+
+Partner organizations
+
+Page 3: Health Issue, Program Plan, & Community Engagement
+
+This page will explain the selected health issue and why it was chosen. It will describe the proposed community health program, detailing how it addresses community needs while using community assets. It will also explain how entry into the community will occur and how community members will be engaged and organized during program planning.
+
+Assignment areas covered:
+
+Rationale for health issue
+
+Program/event description
+
+Community entry strategies
+
+Community organizing methods
+
+Use of assets and resource limitations
+
+Page 4: Empowerment, Cultural Humility, & Evaluation
+
+This page will focus on how the program empowers the community and supports self-determination. It will outline strategies for cultural humility, accessibility, and respectful engagement. The page will also explain how success and limitations will be measured and how evaluation results will be shared and used collaboratively.
+
+Assignment areas covered:
+
+Community empowerment
+
+Cultural humility and competence
+
+Measuring success and failure
+
+Page 5: Policy Considerations
+
+This page will present two policy ideas related to the community health issue. It will explain how each policy could improve community health outcomes, discuss benefits and drawbacks, and address the likelihood of policy enactment.
+
+Assignment areas covered:
+
+Policy idea #1 (impact, pros/cons, feasibility)
+
+Policy idea #2 (impact, pros/cons, feasibility)
+
+Design & Functional Considerations
+
+The website will feature a simple, intuitive navigation structure that aligns with the pages above. Content will be written in clear, accessible language and organized with headings that reflect the assignment criteria. The site will be responsive and optimized for both desktop and mobile viewing.

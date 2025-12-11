@@ -6,9 +6,10 @@ import { Button } from "@/components/ui/button";
 const navItems = [
   { href: "/", label: "Home" },
   { href: "/needs-assets", label: "Needs & Assets" },
-  { href: "/health-program", label: "Health Program" },
+  { href: "/health-program", label: "Program" },
   { href: "/empowerment", label: "Empowerment" },
   { href: "/policy", label: "Policy" },
+  { href: "/contact", label: "Contact" },
 ];
 
 export default function Navigation() {
@@ -20,9 +21,15 @@ export default function Navigation() {
       <nav className="max-w-6xl mx-auto px-6">
         <div className="flex items-center justify-between gap-4 h-16">
           <Link href="/">
-            <span className="font-semibold text-lg" data-testid="link-logo">
-              Community Health Project
-            </span>
+            <div className="flex items-center gap-3" data-testid="link-logo">
+              <div className="w-10 h-10 rounded-md bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white font-bold text-lg">
+                C
+              </div>
+              <div className="hidden sm:block">
+                <span className="font-semibold text-sm">CILNCF Internship</span>
+                <p className="text-xs text-muted-foreground">Community Health Project</p>
+              </div>
+            </div>
           </Link>
 
           <div className="hidden md:flex items-center gap-1">

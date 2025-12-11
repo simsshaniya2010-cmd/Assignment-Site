@@ -4,10 +4,10 @@ export default function Footer() {
       <div className="max-w-6xl mx-auto px-6">
         <div className="text-center text-sm text-muted-foreground">
           <p data-testid="text-footer">
-            Community Health Semester Project
+            CILNCF Internship — Community Health Project
           </p>
           <p className="mt-1">
-            Developed for academic purposes only
+            Developed for academic purposes • Center for Independent Living of North Central Florida
           </p>
         </div>
       </div>

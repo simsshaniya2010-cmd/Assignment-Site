@@ -1,0 +1,298 @@
+<!doctype html>
+<!--
+  CILNCF Internship — Single-file website (streamlined per assignment)
+  Pages combined into sections:
+  1) Home / Community Overview
+  2) Community Needs, Assets & Stakeholders
+  3) Health Issue, Program Plan & Community Engagement
+  4) Empowerment, Cultural Humility & Evaluation
+  5) Policy Considerations
+  Editable: replace [Your Name] and any local details.
+  In-text APA citations reference Center for Independent Living of North Central Florida (CILNCF, n.d.)
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CILNCF Internship — Community Health Project</title>
+  <meta name="description" content="Semester project: Community health program plan developed during an internship with CILNCF." />
+  <style>
+    :root{
+      --bg:#ffffff; --text:#121212; --muted:#555; --accent:#0b6; --card:#fbfffb;
+      --max-w:1000px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      color:var(--text); background:var(--bg); -webkit-font-smoothing:antialiased;
+      line-height:1.55;
+    }
+    .wrap{max-width:var(--max-w); margin:20px auto; padding:20px;}
+    header{display:flex; align-items:center; gap:16px; justify-content:space-between}
+    .brand{display:flex; gap:12px; align-items:center}
+    .logo{width:56px; height:56px; border-radius:8px; background:linear-gradient(135deg,var(--accent),#0b9); display:flex; align-items:center; justify-content:center; color:white; font-weight:700}
+    h1{font-size:1.25rem; margin:0}
+    p.lead{margin:6px 0 0; color:var(--muted); font-size:0.95rem}
+    nav{display:flex; gap:10px; align-items:center}
+    nav a{color:var(--muted); text-decoration:none; font-size:0.95rem; padding:8px 10px; border-radius:6px}
+    nav a.active, nav a:hover{background:#f0fff4; color:var(--text)}
+    main{margin-top:18px}
+    section{background:var(--card); padding:18px; border-radius:10px; margin-bottom:16px; box-shadow:0 1px 0 rgba(0,0,0,0.04)}
+    section h2{margin-top:0; color:#0a6}
+    .cols{display:grid; grid-template-columns:1fr 320px; gap:16px}
+    .panel{background:#fff;padding:14px;border-radius:8px;border:1px solid #eef}
+    ul {margin:8px 0 8px 18px}
+    footer{font-size:0.9rem; color:var(--muted); margin-top:18px; text-align:center}
+    .muted{color:var(--muted)}
+    .callout{background:#fff9eb;border-left:4px solid #f59;padding:12px;border-radius:6px}
+    /* responsive */
+    @media (max-width:880px){
+      .cols{grid-template-columns:1fr; }
+      nav{display:none}
+      .mobile-nav{display:flex; gap:8px}
+      .logo{width:48px;height:48px}
+    }
+    /* simple anchor link focus */
+    a:focus{outline:3px solid rgba(11,102,88,0.18); outline-offset:2px}
+    /* small form */
+    .form-row{display:flex;flex-direction:column;gap:8px}
+    input, textarea, button{font:inherit;padding:8px;border-radius:6px;border:1px solid #ddd}
+    button{background:var(--accent); color:#fff; border:0; cursor:pointer}
+    .citation{font-size:0.88rem; color:var(--muted); margin-top:8px}
+  </style>
+  <script>
+    // smooth scroll for anchor links
+    document.addEventListener('DOMContentLoaded', function(){
+      document.documentElement.style.scrollBehavior = 'smooth';
+      // mobile nav toggle
+      const toggle = () => {
+        const nav = document.querySelector('nav');
+        if(!nav) return;
+        if(window.innerWidth <= 880){
+          nav.style.display = 'none';
+          document.getElementById('menuBtn').onclick = () => {
+            nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+            nav.style.flexDirection = 'column';
+            nav.style.gap = '6px';
+            nav.style.marginTop = '10px';
+          };
+        }
+      };
+      toggle();
+      window.addEventListener('resize', toggle);
+    });
+  </script>
+</head>
+<body>
+  <div class="wrap" role="main">
+    <header>
+      <div class="brand" aria-hidden="false">
+        <div class="logo" aria-hidden="true">C</div>
+        <div>
+          <h1>CILNCF Internship — Community Health Project</h1>
+          <p class="lead">Prepared by: [Your Name] • Internship with Center for Independent Living of North Central Florida (CILNCF).</p>
+        </div>
+      </div>
+
+      <div>
+        <button id="menuBtn" aria-label="Toggle menu" title="Toggle menu" style="display:inline-block;padding:8px 10px;border-radius:8px;border:1px solid #eee;background:#fff">☰</button>
+        <nav aria-label="Primary" role="navigation">
+          <a href="#home" class="active">Home</a>
+          <a href="#needs">Needs & Assets</a>
+          <a href="#program">Program & Engagement</a>
+          <a href="#empower">Empowerment & Eval</a>
+          <a href="#policy">Policy</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- 1: Home / Community Overview -->
+      <section id="home" aria-labelledby="home-heading">
+        <h2 id="home-heading">Home — Community Overview</h2>
+        <div class="cols">
+          <div>
+            <p>
+              <strong>Community definition:</strong> People with disabilities living in the North-Central Florida region served by the Center for Independent Living of North Central Florida (CILNCF). The service area includes 16 counties and supports a cross-disability population with a mix of urban and rural needs (Center for Independent Living of North Central Florida [CILNCF], n.d.).</p>
+
+            <h3>Who is included / excluded</h3>
+            <p class="muted">Included:</p>
+            <ul>
+              <li>Residents with physical, sensory, cognitive, or developmental disabilities within CILNCF's 16-county region.</li>
+              <li>Youth transitioning from school to work and adults seeking independent living supports.</li>
+            </ul>
+            <p class="muted">Excluded:</p>
+            <ul>
+              <li>Individuals outside the 16-county service area.</li>
+              <li>People requiring residential long-term institutional care (CILNCF is non-residential).</li>
+            </ul>
+
+            <p class="citation">In-text APA citation example: (Center for Independent Living of North Central Florida [CILNCF], n.d.).</p>
+          </div>
+
+          <aside class="panel" aria-label="Quick facts">
+            <strong>Quick facts</strong>
+            <ul>
+              <li>Organization: CILNCF (consumer-directed, non-residential).</li>
+              <li>Services: advocacy, independent living skills (ILS), ramp/repair, DME closet, peer support.</li>
+              <li>Geography: 16 counties in North-Central Florida.</li>
+            </ul>
+            <p class="muted">Source: CILNCF public materials (CILNCF, n.d.).</p>
+          </aside>
+        </div>
+      </section>
+
+      <!-- 2: Community Needs, Assets & Stakeholders -->
+      <section id="needs" aria-labelledby="needs-heading">
+        <h2 id="needs-heading">Community Needs, Assets & Stakeholders</h2>
+        <div class="cols">
+          <div>
+            <h3>Identified needs</h3>
+            <p>Major needs identified through CILNCF program offerings and community-driven priorities:</p>
+            <ul>
+              <li>Safe home access and mobility supports (ramps, home modifications).</li>
+              <li>Durable medical equipment (DME) access and loan/referral systems.</li>
+              <li>Independent living skills, benefits navigation, and peer support.</li>
+              <li>Accessible communication (ASL, plain language) and transportation options.</li>
+            </ul>
+
+            <h3>How needs were determined</h3>
+            <p>These needs are documented by the types of services CILNCF operates (e.g., ramp program, equipment closet, ILS classes) and by using consumer-driven input channels (peer support and governance). Using organizational program offerings as indicators is a pragmatic method for aligning the project to demonstrated community priorities (CILNCF, n.d.).</p>
+
+            <h3>Community assets & stakeholders</h3>
+            <ul>
+              <li>CILNCF staff, peer leaders, and volunteer ramp builders.</li>
+              <li>High School High Tech (HSHT) relationships and youth volunteers.</li>
+              <li>Local nonprofits, faith groups, and county human services.</li>
+              <li>Sign language and accessibility resources coordinated through CILNCF.</li>
+            </ul>
+          </div>
+
+          <aside class="panel" aria-label="Gatekeepers and entry points">
+            <strong>Gatekeepers & entry points</strong>
+            <ul>
+              <li>CILNCF program coordinators and executive staff (primary gatekeepers).</li>
+              <li>Peer leaders and long-term consumers (influential community voices).</li>
+              <li>School/vocational program contacts (youth outreach).</li>
+            </ul>
+            <p class="muted">These stakeholders will be engaged during planning and implementation.</p>
+          </aside>
+        </div>
+      </section>
+
+      <!-- 3: Health Issue, Program Plan & Community Engagement -->
+      <section id="program" aria-labelledby="program-heading">
+        <h2 id="program-heading">Health Issue, Program Plan & Community Engagement</h2>
+
+        <h3>Selected health focus & rationale</h3>
+        <p>
+          <strong>Focus:</strong> Improving home access and independent living supports (ramps, DME, short ILS). This focus was chosen because improving physical access yields immediate functional benefit—reducing fall risk and increasing capacity for independent living—and aligns with CILNCF’s core services (CILNCF, n.d.).
+        </p>
+
+        <h3>Program overview — "Access & Independence Day"</h3>
+        <p>
+          A single-day community program combining scheduled ramp builds, a DME clinic (equipment loan/assessment), and short Independent Living Skills (ILS) mini-workshops. Core features:
+        </p>
+        <ul>
+          <li>Pre-event intake and eligibility screening coordinated with CILNCF staff and peer leaders.</li>
+          <li>Ramp installations by volunteer crews (with professional oversight) for approved recipients.</li>
+          <li>DME clinic that redistributes safe, refurbished equipment from a CIL-run closet.</li>
+          <li>ILS mini-workshops (self-advocacy, benefits navigation, home safety).</li>
+        </ul>
+
+        <h3>How the program uses assets & meets needs</h3>
+        <p>The program leverages CILNCF’s equipment closet, peer leadership, volunteer labor, and HSHT partnerships to deliver services with low client cost and measurable outputs (ramps built, equipment loans, workshop attendance).</p>
+
+        <h3>Community entry & engagement strategies</h3>
+        <ul>
+          <li>Co-host planning meetings with CILNCF staff and peer leaders before public outreach.</li>
+          <li>Attend existing ILS/peer support meetings to listen and recruit participants.</li>
+          <li>Create accessible outreach materials (plain language, large print, ASL video summaries).</li>
+          <li>Use participatory planning: consumers help set eligibility and recipient prioritization criteria.</li>
+        </ul>
+      </section>
+
+      <!-- 4: Empowerment, Cultural Humility & Evaluation -->
+      <section id="empower" aria-labelledby="empower-heading">
+        <h2 id="empower-heading">Empowerment, Cultural Humility & Evaluation</h2>
+
+        <h3>Empowerment strategies</h3>
+        <p>
+          The project centers consumer decision-making by involving peer leaders in planning, training community members as peer navigators, and providing ILS trainings that build self-advocacy and resource navigation skills.
+        </p>
+
+        <h3>Cultural humility & accessibility</h3>
+        <ul>
+          <li>Co-design with peer leaders and allow feedback loops before, during, and after the event.</li>
+          <li>Provide ASL interpretation, plain-language materials, and multiple communication channels.</li>
+          <li>Train volunteers in disability etiquette, consent, and trauma-informed home visits.</li>
+        </ul>
+
+        <h3>Evaluation: measuring success & learning from failure</h3>
+        <p>Quantitative indicators: number of ramps completed, DME loans, ILS attendance, volunteer hours, and referrals. Qualitative indicators: accessible satisfaction surveys, short recipient interviews, and peer-leader debriefs. Use results to adjust eligibility criteria, frequency, or scope and to pursue funding for scale-up.</p>
+
+        <div class="callout" role="note">
+          <strong>Process notes:</strong> All data collection tools will be accessible (large print, phone intake, or ASL where needed). Evaluation findings will be summarized and shared with CILNCF staff and community partners in accessible formats.
+        </div>
+      </section>
+
+      <!-- 5: Policy Considerations -->
+      <section id="policy" aria-labelledby="policy-heading">
+        <h2 id="policy-heading">Policy Considerations</h2>
+
+        <h3>Policy idea #1 — Local grant program for home accessibility modifications</h3>
+        <p><strong>Summary:</strong> County or municipal grants to fund ramps, grab bars, and threshold modifications for low-income residents with disabilities, administered via local CILs or community action agencies.</p>
+        <p><strong>How it helps:</strong> Lowers financial barriers to home access, reduces falls and emergency utilization, and expands capacity for local ramp programs.</p>
+        <p><strong>Pros / Cons:</strong> Pros — direct impact, measurable outcomes; Cons — requires budget allocation, permitting complexity.</p>
+        <p><strong>Feasibility:</strong> Moderate. Municipalities may support fall-prevention initiatives, but competing budget priorities can be a barrier.</p>
+
+        <h3>Policy idea #2 — State incentives for nonprofit DME reuse networks</h3>
+        <p><strong>Summary:</strong> State grants or tax incentives to support nonprofit equipment donation, refurbishment, and distribution networks to increase access to safe DME.</p>
+        <p><strong>How it helps:</strong> Expands equipment availability, reduces waste, and lowers costs for consumers and CILs operating equipment closets.</p>
+        <p><strong>Pros / Cons:</strong> Pros — environmental and public health benefits; Cons — requires oversight for device safety and startup funding.</p>
+        <p><strong>Feasibility:</strong> Variable; partnerships with health systems and advocacy groups increase chances of legislative support.</p>
+      </section>
+
+      <!-- Contact / resources (compact) -->
+      <section id="contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Contact & Resources</h2>
+        <div class="cols">
+          <div>
+            <p>If you have questions or want to collaborate on this project, contact:</p>
+            <p><strong>[Your Name]</strong><br>
+              Email: <em>your.email@example.com</em> (replace before publishing)</p>
+
+            <h3>Selected references (APA, examples)</h3>
+            <p class="muted">
+              Center for Independent Living of North Central Florida. (n.d.). About the CIL. Retrieved from https://www.cilncf.org/about-us/ (CILNCF, n.d.)
+            </p>
+            <p class="muted">
+              Center for Independent Living of North Central Florida. (n.d.). Services. Retrieved from https://www.cilncf.org/services/ (CILNCF, n.d.)
+            </p>
+            <p class="muted">Add any course materials or additional citations required by your instructor.</p>
+          </div>
+
+          <aside class="panel" aria-label="Quick contact form">
+            <strong>Send a short message</strong>
+            <form onsubmit="alert('This is a static demo. Replace with server endpoint or mailto.'); return false;" aria-label="Contact form">
+              <div class="form-row">
+                <label for="name">Name (optional)</label>
+                <input id="name" name="name" placeholder="Your name" />
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Brief question or comment"></textarea>
+                <button type="submit">Send message</button>
+              </div>
+            </form>
+            <p class="muted" style="margin-top:10px;font-size:0.85rem;">Note: The form is a static example. If submitting to your instructor as a working site, replace the form action with a real endpoint or use a mailto link.</p>
+          </aside>
+        </div>
+      </section>
+
+      <footer>
+        <p class="muted">This single-file site is formatted to mirror the assignment rubric: combined sections, clear academic focus, accessible language, and in-text APA citation examples. Replace placeholders and add personal reflections or local data before submission.</p>
+        <p style="margin-top:8px">© [Your Name] — Internship with CILNCF</p>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

@@ -10,6 +10,7 @@ import NeedsAssets from "@/pages/NeedsAssets";
 import HealthProgram from "@/pages/HealthProgram";
 import Empowerment from "@/pages/Empowerment";
 import Policy from "@/pages/Policy";
+import Contact from "@/pages/Contact";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -20,6 +21,7 @@ function Router() {
       <Route path="/health-program" component={HealthProgram} />
       <Route path="/empowerment" component={Empowerment} />
       <Route path="/policy" component={Policy} />
+      <Route path="/contact" component={Contact} />
       <Route component={NotFound} />
     </Switch>
   );

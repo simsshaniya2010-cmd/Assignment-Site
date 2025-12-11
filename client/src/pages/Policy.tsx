@@ -1,83 +1,161 @@
 import PageHeader from "@/components/PageHeader";
 import ContentSection from "@/components/ContentSection";
-import PolicyCard from "@/components/PolicyCard";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
+import { CheckCircle2, XCircle, Scale, Home, Recycle } from "lucide-react";
 
 export default function Policy() {
   return (
     <div>
       <PageHeader 
         title="Policy Considerations"
-        subtitle="Two policy recommendations that could improve community health outcomes, with analysis of benefits, drawbacks, and likelihood of implementation."
+        subtitle="Two policy ideas that could improve community health outcomes for people with disabilities in North-Central Florida."
       />
       
       <div className="max-w-6xl mx-auto px-6 py-12">
         <ContentSection title="Policy Recommendations" id="recommendations">
-          <p className="text-muted-foreground leading-relaxed mb-8">
-            The following policy recommendations are informed by community health assessment 
-            findings and evidence-based best practices. Each policy is evaluated for its 
-            potential impact, advantages and disadvantages, and feasibility of enactment.
-          </p>
-          
-          {/* todo: remove mock functionality - replace with actual policy data */}
           <div className="space-y-8">
-            <PolicyCard
-              title="Policy 1: Community Health Worker Certification and Reimbursement"
-              description="Establish state-level certification standards for community health workers (CHWs) and require Medicaid and commercial insurers to reimburse for CHW services in chronic disease management and prevention programs."
-              pros={[
-                "Creates sustainable funding mechanism for community-based health services",
-                "Professionalizes the CHW workforce and improves quality standards",
-                "Increases access to culturally appropriate care in underserved communities",
-                "Reduces healthcare costs through prevention and early intervention",
-                "Creates employment opportunities within the community"
-              ]}
-              cons={[
-                "Implementation requires significant administrative infrastructure",
-                "Certification requirements may create barriers for some community members",
-                "Reimbursement rates may not cover full program costs initially",
-                "Healthcare system buy-in and integration challenges",
-                "Potential for medicalization of community-based approaches"
-              ]}
-              feasibility="medium"
-            />
+            <Card>
+              <CardHeader>
+                <div className="flex flex-wrap items-start justify-between gap-3">
+                  <div className="flex items-center gap-3">
+                    <Home className="h-6 w-6 text-emerald-600" />
+                    <CardTitle className="text-xl">Policy #1: Local Grant Program for Home Accessibility Modifications</CardTitle>
+                  </div>
+                  <Badge variant="secondary" className="flex items-center gap-1">
+                    <Scale className="h-3 w-3" />
+                    Moderate Feasibility
+                  </Badge>
+                </div>
+              </CardHeader>
+              <CardContent className="space-y-6">
+                <div>
+                  <h4 className="font-medium mb-2">Summary</h4>
+                  <p className="text-muted-foreground leading-relaxed">
+                    County or municipal grants to fund ramps, grab bars, and threshold modifications for 
+                    low-income residents with disabilities, administered via local CILs or community action agencies.
+                  </p>
+                </div>
+                
+                <div>
+                  <h4 className="font-medium mb-2">How It Helps</h4>
+                  <p className="text-muted-foreground leading-relaxed">
+                    Lowers financial barriers to home access, reduces falls and emergency utilization, 
+                    and expands capacity for local ramp programs.
+                  </p>
+                </div>
 
-            <PolicyCard
-              title="Policy 2: Healthy Food Access Zone Designation"
-              description="Create a municipal designation for 'Healthy Food Access Zones' in underserved areas, providing tax incentives for grocery stores and farmers markets, zoning flexibility for urban agriculture, and grants for community food initiatives."
-              pros={[
-                "Directly addresses food desert conditions identified in assessment",
-                "Economic development benefits for the community",
-                "Multiple intervention points (retail, agriculture, community programs)",
-                "Builds on successful models in other municipalities",
-                "Supports local food systems and entrepreneurship"
-              ]}
-              cons={[
-                "Requires coordination across multiple municipal departments",
-                "Tax incentives reduce municipal revenue in short term",
-                "May take years to see significant changes in food access",
-                "Grocery store recruitment challenges in low-income areas",
-                "Ongoing monitoring and enforcement requirements"
-              ]}
-              feasibility="high"
-            />
-          </div>
-        </ContentSection>
+                <div className="grid md:grid-cols-2 gap-6">
+                  <div>
+                    <h4 className="font-medium mb-3 flex items-center gap-2">
+                      <CheckCircle2 className="h-4 w-4 text-green-600" />
+                      Pros
+                    </h4>
+                    <ul className="space-y-2">
+                      <li className="text-sm text-muted-foreground pl-6 relative before:content-['•'] before:absolute before:left-2 before:text-emerald-600">
+                        Direct impact on recipients
+                      </li>
+                      <li className="text-sm text-muted-foreground pl-6 relative before:content-['•'] before:absolute before:left-2 before:text-emerald-600">
+                        Measurable outcomes (ramps built, falls prevented)
+                      </li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h4 className="font-medium mb-3 flex items-center gap-2">
+                      <XCircle className="h-4 w-4 text-red-600" />
+                      Cons
+                    </h4>
+                    <ul className="space-y-2">
+                      <li className="text-sm text-muted-foreground pl-6 relative before:content-['•'] before:absolute before:left-2">
+                        Requires budget allocation
+                      </li>
+                      <li className="text-sm text-muted-foreground pl-6 relative before:content-['•'] before:absolute before:left-2">
+                        Permitting complexity
+                      </li>
+                    </ul>
+                  </div>
+                </div>
 
-        <div className="border-t border-border my-10" />
+                <div className="pt-4 border-t border-border">
+                  <h4 className="font-medium mb-2">Feasibility Assessment</h4>
+                  <p className="text-muted-foreground text-sm leading-relaxed">
+                    <strong>Moderate.</strong> Municipalities may support fall-prevention initiatives, 
+                    but competing budget priorities can be a barrier.
+                  </p>
+                </div>
+              </CardContent>
+            </Card>
 
-        <ContentSection title="Implementation Considerations" id="implementation">
-          <div className="prose prose-gray dark:prose-invert max-w-none">
-            <p className="text-muted-foreground leading-relaxed">
-              Successful policy implementation requires sustained advocacy, coalition building, 
-              and engagement with decision-makers at local and state levels. Community voice 
-              must be centered throughout the policy development process to ensure that enacted 
-              policies truly reflect community priorities and needs.
-            </p>
-            <p className="text-muted-foreground leading-relaxed mt-4">
-              The community health program described in this project can serve as a demonstration 
-              of the need for these policy changes and provide evidence to support advocacy efforts. 
-              Building relationships with policymakers and participating in public comment processes 
-              are important strategies for advancing these recommendations.
-            </p>
+            <Card>
+              <CardHeader>
+                <div className="flex flex-wrap items-start justify-between gap-3">
+                  <div className="flex items-center gap-3">
+                    <Recycle className="h-6 w-6 text-emerald-600" />
+                    <CardTitle className="text-xl">Policy #2: State Incentives for Nonprofit DME Reuse Networks</CardTitle>
+                  </div>
+                  <Badge variant="outline" className="flex items-center gap-1">
+                    <Scale className="h-3 w-3" />
+                    Variable Feasibility
+                  </Badge>
+                </div>
+              </CardHeader>
+              <CardContent className="space-y-6">
+                <div>
+                  <h4 className="font-medium mb-2">Summary</h4>
+                  <p className="text-muted-foreground leading-relaxed">
+                    State grants or tax incentives to support nonprofit equipment donation, refurbishment, 
+                    and distribution networks to increase access to safe durable medical equipment (DME).
+                  </p>
+                </div>
+                
+                <div>
+                  <h4 className="font-medium mb-2">How It Helps</h4>
+                  <p className="text-muted-foreground leading-relaxed">
+                    Expands equipment availability, reduces waste, and lowers costs for consumers 
+                    and CILs operating equipment closets.
+                  </p>
+                </div>
+
+                <div className="grid md:grid-cols-2 gap-6">
+                  <div>
+                    <h4 className="font-medium mb-3 flex items-center gap-2">
+                      <CheckCircle2 className="h-4 w-4 text-green-600" />
+                      Pros
+                    </h4>
+                    <ul className="space-y-2">
+                      <li className="text-sm text-muted-foreground pl-6 relative before:content-['•'] before:absolute before:left-2 before:text-emerald-600">
+                        Environmental benefits (reduced waste)
+                      </li>
+                      <li className="text-sm text-muted-foreground pl-6 relative before:content-['•'] before:absolute before:left-2 before:text-emerald-600">
+                        Public health benefits (increased access)
+                      </li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h4 className="font-medium mb-3 flex items-center gap-2">
+                      <XCircle className="h-4 w-4 text-red-600" />
+                      Cons
+                    </h4>
+                    <ul className="space-y-2">
+                      <li className="text-sm text-muted-foreground pl-6 relative before:content-['•'] before:absolute before:left-2">
+                        Requires oversight for device safety
+                      </li>
+                      <li className="text-sm text-muted-foreground pl-6 relative before:content-['•'] before:absolute before:left-2">
+                        Startup funding needed
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div className="pt-4 border-t border-border">
+                  <h4 className="font-medium mb-2">Feasibility Assessment</h4>
+                  <p className="text-muted-foreground text-sm leading-relaxed">
+                    <strong>Variable.</strong> Partnerships with health systems and advocacy groups 
+                    increase chances of legislative support.
+                  </p>
+                </div>
+              </CardContent>
+            </Card>
           </div>
         </ContentSection>
       </div>

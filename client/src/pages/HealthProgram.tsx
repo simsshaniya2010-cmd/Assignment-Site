@@ -1,51 +1,50 @@
 import PageHeader from "@/components/PageHeader";
 import ContentSection from "@/components/ContentSection";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
-import { Target, Lightbulb, Users, Calendar, CheckCircle2 } from "lucide-react";
+import { Target, Lightbulb, Users, Calendar, CheckCircle2, Wrench, Package, BookOpen, Handshake } from "lucide-react";
 
 export default function HealthProgram() {
   return (
     <div>
       <PageHeader 
         title="Health Issue, Program Plan & Community Engagement"
-        subtitle="Details on the selected health issue, proposed community health program, and strategies for community entry and engagement."
+        subtitle="Details on the selected health focus, the proposed 'Access & Independence Day' program, and strategies for community entry and engagement."
       />
       
       <div className="max-w-6xl mx-auto px-6 py-12">
-        <ContentSection title="Selected Health Issue" id="health-issue">
-          {/* todo: remove mock functionality - replace with actual health issue data */}
-          <Card className="bg-primary/5 border-primary/20">
+        <ContentSection title="Selected Health Focus & Rationale" id="health-issue">
+          <Card className="bg-emerald-50 dark:bg-emerald-950/20 border-emerald-200 dark:border-emerald-800">
             <CardHeader>
               <div className="flex items-center gap-3">
-                <Target className="h-6 w-6 text-primary" />
-                <CardTitle className="text-xl">Chronic Disease Prevention and Management</CardTitle>
+                <Target className="h-6 w-6 text-emerald-600" />
+                <CardTitle className="text-xl">Improving Home Access and Independent Living Supports</CardTitle>
               </div>
             </CardHeader>
             <CardContent className="space-y-4">
               <p className="text-muted-foreground leading-relaxed">
-                The selected health issue focuses on chronic disease prevention and management, 
-                specifically targeting conditions such as diabetes, hypertension, and cardiovascular 
-                disease that disproportionately affect the community.
+                <strong className="text-foreground">Focus:</strong> Improving home access and independent living supports 
+                (ramps, DME, short ILS). This focus was chosen because improving physical access yields immediate 
+                functional benefit—reducing fall risk and increasing capacity for independent living—and aligns with 
+                CILNCF's core services (CILNCF, n.d.).
               </p>
               <div>
-                <h4 className="font-medium mb-2">Rationale for Selection:</h4>
+                <h4 className="font-medium mb-2">Why This Focus:</h4>
                 <ul className="space-y-2 text-muted-foreground">
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="h-4 w-4 text-primary mt-1 shrink-0" />
-                    High prevalence rates identified through community health assessment data
+                    <CheckCircle2 className="h-4 w-4 text-emerald-600 mt-1 shrink-0" />
+                    Immediate functional benefit for recipients
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="h-4 w-4 text-primary mt-1 shrink-0" />
-                    Significant community concern expressed through surveys and focus groups
+                    <CheckCircle2 className="h-4 w-4 text-emerald-600 mt-1 shrink-0" />
+                    Reduces fall risk and emergency utilization
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="h-4 w-4 text-primary mt-1 shrink-0" />
-                    Availability of evidence-based interventions that can be adapted locally
+                    <CheckCircle2 className="h-4 w-4 text-emerald-600 mt-1 shrink-0" />
+                    Increases capacity for independent living
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="h-4 w-4 text-primary mt-1 shrink-0" />
-                    Alignment with existing community assets and partner organization priorities
+                    <CheckCircle2 className="h-4 w-4 text-emerald-600 mt-1 shrink-0" />
+                    Aligns with CILNCF's established core services
                   </li>
                 </ul>
               </div>
@@ -55,74 +54,57 @@ export default function HealthProgram() {
 
         <div className="border-t border-border my-10" />
 
-        <ContentSection title="Proposed Program" id="program">
+        <ContentSection title="Program Overview — 'Access & Independence Day'" id="program">
           <p className="text-muted-foreground leading-relaxed mb-6">
-            The proposed community health program addresses identified needs while 
-            leveraging existing community assets and resources.
+            A single-day community program combining scheduled ramp builds, a DME clinic (equipment loan/assessment), 
+            and short Independent Living Skills (ILS) mini-workshops.
           </p>
           
-          {/* todo: remove mock functionality - replace with actual program data */}
           <Card>
             <CardHeader>
               <div className="flex items-center gap-3">
-                <Lightbulb className="h-5 w-5 text-primary" />
-                <CardTitle>Community Wellness Initiative</CardTitle>
+                <Lightbulb className="h-5 w-5 text-emerald-600" />
+                <CardTitle>Core Program Features</CardTitle>
               </div>
             </CardHeader>
             <CardContent className="space-y-6">
-              <div>
-                <h4 className="font-medium mb-3">Program Components:</h4>
-                <div className="grid md:grid-cols-2 gap-4">
-                  <div className="p-4 rounded-md bg-muted/50">
-                    <h5 className="font-medium text-sm mb-2">Health Education Workshops</h5>
-                    <p className="text-sm text-muted-foreground">
-                      Monthly community workshops covering nutrition, physical activity, 
-                      medication management, and self-monitoring techniques.
-                    </p>
+              <div className="grid md:grid-cols-2 gap-4">
+                <div className="p-4 rounded-md bg-muted/50">
+                  <div className="flex items-center gap-2 mb-2">
+                    <Users className="h-4 w-4 text-emerald-600" />
+                    <h5 className="font-medium text-sm">Pre-Event Intake</h5>
                   </div>
-                  <div className="p-4 rounded-md bg-muted/50">
-                    <h5 className="font-medium text-sm mb-2">Community Health Screenings</h5>
-                    <p className="text-sm text-muted-foreground">
-                      Quarterly screening events offering blood pressure checks, glucose 
-                      monitoring, and health risk assessments.
-                    </p>
-                  </div>
-                  <div className="p-4 rounded-md bg-muted/50">
-                    <h5 className="font-medium text-sm mb-2">Peer Support Groups</h5>
-                    <p className="text-sm text-muted-foreground">
-                      Weekly peer-led support groups for individuals managing chronic 
-                      conditions, facilitated by trained community health workers.
-                    </p>
-                  </div>
-                  <div className="p-4 rounded-md bg-muted/50">
-                    <h5 className="font-medium text-sm mb-2">Resource Navigation</h5>
-                    <p className="text-sm text-muted-foreground">
-                      One-on-one assistance connecting participants with healthcare 
-                      services, insurance enrollment, and social services.
-                    </p>
-                  </div>
+                  <p className="text-sm text-muted-foreground">
+                    Pre-event intake and eligibility screening coordinated with CILNCF staff and peer leaders.
+                  </p>
                 </div>
-              </div>
-
-              <div>
-                <h4 className="font-medium mb-3">Utilization of Community Assets:</h4>
-                <div className="flex flex-wrap gap-2">
-                  <Badge>Community Center Facilities</Badge>
-                  <Badge>Faith Organization Meeting Spaces</Badge>
-                  <Badge>Local Health Department Support</Badge>
-                  <Badge>University Student Volunteers</Badge>
-                  <Badge>Healthcare Partner Expertise</Badge>
+                <div className="p-4 rounded-md bg-muted/50">
+                  <div className="flex items-center gap-2 mb-2">
+                    <Wrench className="h-4 w-4 text-emerald-600" />
+                    <h5 className="font-medium text-sm">Ramp Installations</h5>
+                  </div>
+                  <p className="text-sm text-muted-foreground">
+                    Ramp installations by volunteer crews (with professional oversight) for approved recipients.
+                  </p>
                 </div>
-              </div>
-
-              <div>
-                <h4 className="font-medium mb-3">Resource Considerations:</h4>
-                <p className="text-muted-foreground text-sm leading-relaxed">
-                  The program design acknowledges resource limitations and prioritizes 
-                  sustainability through volunteer engagement, in-kind contributions from 
-                  partners, and leveraging existing infrastructure. Grant funding will be 
-                  pursued for supplies and materials.
-                </p>
+                <div className="p-4 rounded-md bg-muted/50">
+                  <div className="flex items-center gap-2 mb-2">
+                    <Package className="h-4 w-4 text-emerald-600" />
+                    <h5 className="font-medium text-sm">DME Clinic</h5>
+                  </div>
+                  <p className="text-sm text-muted-foreground">
+                    DME clinic that redistributes safe, refurbished equipment from a CIL-run closet.
+                  </p>
+                </div>
+                <div className="p-4 rounded-md bg-muted/50">
+                  <div className="flex items-center gap-2 mb-2">
+                    <BookOpen className="h-4 w-4 text-emerald-600" />
+                    <h5 className="font-medium text-sm">ILS Mini-Workshops</h5>
+                  </div>
+                  <p className="text-sm text-muted-foreground">
+                    ILS mini-workshops covering self-advocacy, benefits navigation, and home safety.
+                  </p>
+                </div>
               </div>
             </CardContent>
           </Card>
@@ -130,33 +112,33 @@ export default function HealthProgram() {
 
         <div className="border-t border-border my-10" />
 
-        <ContentSection title="Community Entry & Engagement" id="engagement">
+        <ContentSection title="How the Program Uses Assets & Meets Needs" id="assets-use">
+          <p className="text-muted-foreground leading-relaxed">
+            The program leverages CILNCF's equipment closet, peer leadership, volunteer labor, and HSHT partnerships 
+            to deliver services with low client cost and measurable outputs (ramps built, equipment loans, workshop attendance).
+          </p>
+        </ContentSection>
+
+        <div className="border-t border-border my-10" />
+
+        <ContentSection title="Community Entry & Engagement Strategies" id="engagement">
           <div className="grid md:grid-cols-2 gap-6">
-            {/* todo: remove mock functionality - replace with actual engagement data */}
             <Card>
               <CardHeader>
                 <div className="flex items-center gap-3">
-                  <Users className="h-5 w-5 text-primary" />
+                  <Handshake className="h-5 w-5 text-emerald-600" />
                   <CardTitle className="text-lg">Entry Strategies</CardTitle>
                 </div>
               </CardHeader>
               <CardContent>
                 <ul className="space-y-3 text-muted-foreground">
                   <li className="flex items-start gap-2">
-                    <span className="text-primary font-bold">1.</span>
-                    Building relationships with identified gatekeepers before program launch
+                    <span className="text-emerald-600 font-bold">1.</span>
+                    Co-host planning meetings with CILNCF staff and peer leaders before public outreach
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-primary font-bold">2.</span>
-                    Attending existing community meetings and events to establish presence
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-primary font-bold">3.</span>
-                    Partnering with trusted local organizations for introductions and endorsement
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-primary font-bold">4.</span>
-                    Hiring community members as program staff and health workers
+                    <span className="text-emerald-600 font-bold">2.</span>
+                    Attend existing ILS/peer support meetings to listen and recruit participants
                   </li>
                 </ul>
               </CardContent>
@@ -165,27 +147,19 @@ export default function HealthProgram() {
             <Card>
               <CardHeader>
                 <div className="flex items-center gap-3">
-                  <Calendar className="h-5 w-5 text-primary" />
-                  <CardTitle className="text-lg">Organizing Methods</CardTitle>
+                  <Calendar className="h-5 w-5 text-emerald-600" />
+                  <CardTitle className="text-lg">Engagement Methods</CardTitle>
                 </div>
               </CardHeader>
               <CardContent>
                 <ul className="space-y-3 text-muted-foreground">
                   <li className="flex items-start gap-2">
-                    <span className="text-primary font-bold">1.</span>
-                    Forming a community advisory board with diverse representation
+                    <span className="text-emerald-600 font-bold">3.</span>
+                    Create accessible outreach materials (plain language, large print, ASL video summaries)
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-primary font-bold">2.</span>
-                    Conducting listening sessions to refine program design with community input
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-primary font-bold">3.</span>
-                    Training community champions to serve as program ambassadors
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-primary font-bold">4.</span>
-                    Establishing regular feedback mechanisms for continuous improvement
+                    <span className="text-emerald-600 font-bold">4.</span>
+                    Use participatory planning: consumers help set eligibility and recipient prioritization criteria
                   </li>
                 </ul>
               </CardContent>

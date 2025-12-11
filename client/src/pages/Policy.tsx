@@ -2,25 +2,25 @@ import PageHeader from "@/components/PageHeader";
 import ContentSection from "@/components/ContentSection";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { CheckCircle2, XCircle, Scale, Home, Recycle } from "lucide-react";
+import { CheckCircle2, XCircle, Scale, Navigation, Megaphone } from "lucide-react";
 
 export default function Policy() {
   return (
     <div>
       <PageHeader 
-        title="Policy Considerations"
-        subtitle="Two policy ideas that could improve community health outcomes for people with disabilities in North-Central Florida."
+        title="5. Policy Proposals (Florida)"
+        subtitle="Two policy ideas chosen to directly address barriers: transportation and access to steady outreach and programming."
       />
       
       <div className="max-w-6xl mx-auto px-6 py-12">
         <ContentSection title="Policy Recommendations" id="recommendations">
           <div className="space-y-8">
-            <Card>
+            <Card className="border-l-4 border-l-emerald-500">
               <CardHeader>
                 <div className="flex flex-wrap items-start justify-between gap-3">
                   <div className="flex items-center gap-3">
-                    <Home className="h-6 w-6 text-emerald-600" />
-                    <CardTitle className="text-xl">Policy #1: Local Grant Program for Home Accessibility Modifications</CardTitle>
+                    <Navigation className="h-6 w-6 text-emerald-600" />
+                    <CardTitle className="text-xl">Florida Community Navigation & Independence Support Act (CNISA)</CardTitle>
                   </div>
                   <Badge variant="secondary" className="flex items-center gap-1">
                     <Scale className="h-3 w-3" />
@@ -32,16 +32,17 @@ export default function Policy() {
                 <div>
                   <h4 className="font-medium mb-2">Summary</h4>
                   <p className="text-muted-foreground leading-relaxed">
-                    County or municipal grants to fund ramps, grab bars, and threshold modifications for 
-                    low-income residents with disabilities, administered via local CILs or community action agencies.
+                    State-funded Independence Navigators based at CILs, an interagency referral response system, 
+                    micro-grants for immediate independence barriers ($250–$1,000), and targeted incentives for 
+                    employers and landlords partnering with CILs.
                   </p>
                 </div>
                 
                 <div>
                   <h4 className="font-medium mb-2">How It Helps</h4>
                   <p className="text-muted-foreground leading-relaxed">
-                    Lowers financial barriers to home access, reduces falls and emergency utilization, 
-                    and expands capacity for local ramp programs.
+                    Speeds navigation of services, reduces small financial barriers that block employment or 
+                    participation, and strengthens the CIL role as a liaison for anyone seeking independence.
                   </p>
                 </div>
 
@@ -53,10 +54,13 @@ export default function Policy() {
                     </h4>
                     <ul className="space-y-2">
                       <li className="text-sm text-muted-foreground pl-6 relative before:content-['•'] before:absolute before:left-2 before:text-emerald-600">
-                        Direct impact on recipients
+                        Immediate problem-solving capacity
                       </li>
                       <li className="text-sm text-muted-foreground pl-6 relative before:content-['•'] before:absolute before:left-2 before:text-emerald-600">
-                        Measurable outcomes (ramps built, falls prevented)
+                        Increases retention in employment and services
+                      </li>
+                      <li className="text-sm text-muted-foreground pl-6 relative before:content-['•'] before:absolute before:left-2 before:text-emerald-600">
+                        Helps rural residents with application/transportation costs
                       </li>
                     </ul>
                   </div>
@@ -67,10 +71,10 @@ export default function Policy() {
                     </h4>
                     <ul className="space-y-2">
                       <li className="text-sm text-muted-foreground pl-6 relative before:content-['•'] before:absolute before:left-2">
-                        Requires budget allocation
+                        Requires state funding and administrative oversight
                       </li>
                       <li className="text-sm text-muted-foreground pl-6 relative before:content-['•'] before:absolute before:left-2">
-                        Permitting complexity
+                        Vulnerable to budget cuts
                       </li>
                     </ul>
                   </div>
@@ -79,23 +83,22 @@ export default function Policy() {
                 <div className="pt-4 border-t border-border">
                   <h4 className="font-medium mb-2">Feasibility Assessment</h4>
                   <p className="text-muted-foreground text-sm leading-relaxed">
-                    <strong>Moderate.</strong> Municipalities may support fall-prevention initiatives, 
-                    but competing budget priorities can be a barrier.
+                    <strong>Moderate</strong> — strong local buy-in likely; state budget realities are the main obstacle.
                   </p>
                 </div>
               </CardContent>
             </Card>
 
-            <Card>
+            <Card className="border-l-4 border-l-emerald-500">
               <CardHeader>
                 <div className="flex flex-wrap items-start justify-between gap-3">
                   <div className="flex items-center gap-3">
-                    <Recycle className="h-6 w-6 text-emerald-600" />
-                    <CardTitle className="text-xl">Policy #2: State Incentives for Nonprofit DME Reuse Networks</CardTitle>
+                    <Megaphone className="h-6 w-6 text-emerald-600" />
+                    <CardTitle className="text-xl">Florida Social Outreach & Access Expansion Policy (SOAEP)</CardTitle>
                   </div>
-                  <Badge variant="outline" className="flex items-center gap-1">
+                  <Badge variant="secondary" className="flex items-center gap-1">
                     <Scale className="h-3 w-3" />
-                    Variable Feasibility
+                    Moderate Feasibility
                   </Badge>
                 </div>
               </CardHeader>
@@ -103,16 +106,16 @@ export default function Policy() {
                 <div>
                   <h4 className="font-medium mb-2">Summary</h4>
                   <p className="text-muted-foreground leading-relaxed">
-                    State grants or tax incentives to support nonprofit equipment donation, refurbishment, 
-                    and distribution networks to increase access to safe durable medical equipment (DME).
+                    State-funded outreach grants for CILs, required distribution points in public agencies, 
+                    an annual Community Independence Expo, and small social-media outreach grants to promote services.
                   </p>
                 </div>
                 
                 <div>
                   <h4 className="font-medium mb-2">How It Helps</h4>
                   <p className="text-muted-foreground leading-relaxed">
-                    Expands equipment availability, reduces waste, and lowers costs for consumers 
-                    and CILs operating equipment closets.
+                    Regularizes outreach so residents actually learn about services; builds trust through 
+                    repeated presence (events, social media, public distribution points).
                   </p>
                 </div>
 
@@ -124,10 +127,13 @@ export default function Policy() {
                     </h4>
                     <ul className="space-y-2">
                       <li className="text-sm text-muted-foreground pl-6 relative before:content-['•'] before:absolute before:left-2 before:text-emerald-600">
-                        Environmental benefits (reduced waste)
+                        Improves awareness of available services
                       </li>
                       <li className="text-sm text-muted-foreground pl-6 relative before:content-['•'] before:absolute before:left-2 before:text-emerald-600">
-                        Public health benefits (increased access)
+                        Increases program participation
+                      </li>
+                      <li className="text-sm text-muted-foreground pl-6 relative before:content-['•'] before:absolute before:left-2 before:text-emerald-600">
+                        Strengthens partner engagement
                       </li>
                     </ul>
                   </div>
@@ -138,10 +144,10 @@ export default function Policy() {
                     </h4>
                     <ul className="space-y-2">
                       <li className="text-sm text-muted-foreground pl-6 relative before:content-['•'] before:absolute before:left-2">
-                        Requires oversight for device safety
+                        Requires sustained funding
                       </li>
                       <li className="text-sm text-muted-foreground pl-6 relative before:content-['•'] before:absolute before:left-2">
-                        Startup funding needed
+                        Coordination across state/local sites needed
                       </li>
                     </ul>
                   </div>
@@ -150,8 +156,7 @@ export default function Policy() {
                 <div className="pt-4 border-t border-border">
                   <h4 className="font-medium mb-2">Feasibility Assessment</h4>
                   <p className="text-muted-foreground text-sm leading-relaxed">
-                    <strong>Variable.</strong> Partnerships with health systems and advocacy groups 
-                    increase chances of legislative support.
+                    <strong>Moderate</strong> — more likely if paired with workforce and health initiatives.
                   </p>
                 </div>
               </CardContent>

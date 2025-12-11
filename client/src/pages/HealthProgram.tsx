@@ -1,170 +1,128 @@
 import PageHeader from "@/components/PageHeader";
 import ContentSection from "@/components/ContentSection";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Target, Lightbulb, Users, Calendar, CheckCircle2, Wrench, Package, BookOpen, Handshake } from "lucide-react";
+import { Target, Lightbulb, Calendar, Users, Eye, Palette, DollarSign, Megaphone } from "lucide-react";
 
 export default function HealthProgram() {
   return (
     <div>
       <PageHeader 
-        title="Health Issue, Program Plan & Community Engagement"
-        subtitle="Details on the selected health focus, the proposed 'Access & Independence Day' program, and strategies for community entry and engagement."
+        title="3. Health Issue & Program Plan"
+        subtitle="Details on the project focus, Community Wellness Wednesdays program model, and community entry strategies."
       />
       
       <div className="max-w-6xl mx-auto px-6 py-12">
-        <ContentSection title="Selected Health Focus & Rationale" id="health-issue">
+        <ContentSection title="Project Focus" id="focus">
           <Card className="bg-emerald-50 dark:bg-emerald-950/20 border-emerald-200 dark:border-emerald-800">
             <CardHeader>
               <div className="flex items-center gap-3">
                 <Target className="h-6 w-6 text-emerald-600" />
-                <CardTitle className="text-xl">Improving Home Access and Independent Living Supports</CardTitle>
+                <CardTitle className="text-xl">Building Independence Wellness and Life Skills</CardTitle>
               </div>
             </CardHeader>
             <CardContent className="space-y-4">
               <p className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Focus:</strong> Improving home access and independent living supports 
-                (ramps, DME, short ILS). This focus was chosen because improving physical access yields immediate 
-                functional benefit—reducing fall risk and increasing capacity for independent living—and aligns with 
-                CILNCF's core services (CILNCF, n.d.).
+                The project focuses on <strong className="text-foreground">building independence wellness and life skills</strong> through 
+                short, structured programs that target one need per week — the same model used in Community Wellness Wednesdays 
+                (e.g., habit-building activities, independent living skill sessions, employment readiness topics).
               </p>
-              <div>
-                <h4 className="font-medium mb-2">Why This Focus:</h4>
-                <ul className="space-y-2 text-muted-foreground">
-                  <li className="flex items-start gap-2">
-                    <CheckCircle2 className="h-4 w-4 text-emerald-600 mt-1 shrink-0" />
-                    Immediate functional benefit for recipients
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <CheckCircle2 className="h-4 w-4 text-emerald-600 mt-1 shrink-0" />
-                    Reduces fall risk and emergency utilization
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <CheckCircle2 className="h-4 w-4 text-emerald-600 mt-1 shrink-0" />
-                    Increases capacity for independent living
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <CheckCircle2 className="h-4 w-4 text-emerald-600 mt-1 shrink-0" />
-                    Aligns with CILNCF's established core services
-                  </li>
-                </ul>
-              </div>
             </CardContent>
           </Card>
         </ContentSection>
 
         <div className="border-t border-border my-10" />
 
-        <ContentSection title="Program Overview — 'Access & Independence Day'" id="program">
+        <ContentSection title="Program Model — Community Wellness Wednesdays" id="program">
           <p className="text-muted-foreground leading-relaxed mb-6">
-            A single-day community program combining scheduled ramp builds, a DME clinic (equipment loan/assessment), 
-            and short Independent Living Skills (ILS) mini-workshops.
+            A weekly wellness program designed to address one specific need per session, keeping participants 
+            comfortable and engaged through predictable, structured activities.
           </p>
           
-          <Card>
-            <CardHeader>
-              <div className="flex items-center gap-3">
-                <Lightbulb className="h-5 w-5 text-emerald-600" />
-                <CardTitle>Core Program Features</CardTitle>
-              </div>
-            </CardHeader>
-            <CardContent className="space-y-6">
-              <div className="grid md:grid-cols-2 gap-4">
-                <div className="p-4 rounded-md bg-muted/50">
-                  <div className="flex items-center gap-2 mb-2">
-                    <Users className="h-4 w-4 text-emerald-600" />
-                    <h5 className="font-medium text-sm">Pre-Event Intake</h5>
-                  </div>
-                  <p className="text-sm text-muted-foreground">
-                    Pre-event intake and eligibility screening coordinated with CILNCF staff and peer leaders.
-                  </p>
-                </div>
-                <div className="p-4 rounded-md bg-muted/50">
-                  <div className="flex items-center gap-2 mb-2">
-                    <Wrench className="h-4 w-4 text-emerald-600" />
-                    <h5 className="font-medium text-sm">Ramp Installations</h5>
-                  </div>
-                  <p className="text-sm text-muted-foreground">
-                    Ramp installations by volunteer crews (with professional oversight) for approved recipients.
-                  </p>
-                </div>
-                <div className="p-4 rounded-md bg-muted/50">
-                  <div className="flex items-center gap-2 mb-2">
-                    <Package className="h-4 w-4 text-emerald-600" />
-                    <h5 className="font-medium text-sm">DME Clinic</h5>
-                  </div>
-                  <p className="text-sm text-muted-foreground">
-                    DME clinic that redistributes safe, refurbished equipment from a CIL-run closet.
-                  </p>
-                </div>
-                <div className="p-4 rounded-md bg-muted/50">
-                  <div className="flex items-center gap-2 mb-2">
-                    <BookOpen className="h-4 w-4 text-emerald-600" />
-                    <h5 className="font-medium text-sm">ILS Mini-Workshops</h5>
-                  </div>
-                  <p className="text-sm text-muted-foreground">
-                    ILS mini-workshops covering self-advocacy, benefits navigation, and home safety.
-                  </p>
-                </div>
-              </div>
-            </CardContent>
-          </Card>
-        </ContentSection>
-
-        <div className="border-t border-border my-10" />
-
-        <ContentSection title="How the Program Uses Assets & Meets Needs" id="assets-use">
-          <p className="text-muted-foreground leading-relaxed">
-            The program leverages CILNCF's equipment closet, peer leadership, volunteer labor, and HSHT partnerships 
-            to deliver services with low client cost and measurable outputs (ramps built, equipment loans, workshop attendance).
-          </p>
-        </ContentSection>
-
-        <div className="border-t border-border my-10" />
-
-        <ContentSection title="Community Entry & Engagement Strategies" id="engagement">
-          <div className="grid md:grid-cols-2 gap-6">
+          <div className="grid md:grid-cols-2 gap-4">
             <Card>
-              <CardHeader>
+              <CardHeader className="pb-3">
                 <div className="flex items-center gap-3">
-                  <Handshake className="h-5 w-5 text-emerald-600" />
-                  <CardTitle className="text-lg">Entry Strategies</CardTitle>
+                  <Lightbulb className="h-5 w-5 text-emerald-600" />
+                  <CardTitle className="text-base">Design Principle</CardTitle>
                 </div>
               </CardHeader>
-              <CardContent>
-                <ul className="space-y-3 text-muted-foreground">
-                  <li className="flex items-start gap-2">
-                    <span className="text-emerald-600 font-bold">1.</span>
-                    Co-host planning meetings with CILNCF staff and peer leaders before public outreach
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-emerald-600 font-bold">2.</span>
-                    Attend existing ILS/peer support meetings to listen and recruit participants
-                  </li>
-                </ul>
+              <CardContent className="text-sm text-muted-foreground">
+                One specific, established need per session so participants know what to expect and remain comfortable and engaged.
               </CardContent>
             </Card>
 
             <Card>
-              <CardHeader>
+              <CardHeader className="pb-3">
                 <div className="flex items-center gap-3">
                   <Calendar className="h-5 w-5 text-emerald-600" />
-                  <CardTitle className="text-lg">Engagement Methods</CardTitle>
+                  <CardTitle className="text-base">Core Activities</CardTitle>
                 </div>
               </CardHeader>
-              <CardContent>
-                <ul className="space-y-3 text-muted-foreground">
-                  <li className="flex items-start gap-2">
-                    <span className="text-emerald-600 font-bold">3.</span>
-                    Create accessible outreach materials (plain language, large print, ASL video summaries)
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-emerald-600 font-bold">4.</span>
-                    Use participatory planning: consumers help set eligibility and recipient prioritization criteria
-                  </li>
-                </ul>
+              <CardContent className="text-sm text-muted-foreground">
+                Wheel of Habits, Team Relay (adapted), Habit Mapping, Human Board Game — each adaptable to different ability levels.
+              </CardContent>
+            </Card>
+
+            <Card>
+              <CardHeader className="pb-3">
+                <div className="flex items-center gap-3">
+                  <Eye className="h-5 w-5 text-emerald-600" />
+                  <CardTitle className="text-base">Accessibility</CardTitle>
+                </div>
+              </CardHeader>
+              <CardContent className="text-sm text-muted-foreground">
+                ASL interpretation, plain language materials, large print, and multiple engagement options (verbal, visual, tactile).
+              </CardContent>
+            </Card>
+
+            <Card>
+              <CardHeader className="pb-3">
+                <div className="flex items-center gap-3">
+                  <DollarSign className="h-5 w-5 text-emerald-600" />
+                  <CardTitle className="text-base">Resource Approach</CardTitle>
+                </div>
+              </CardHeader>
+              <CardContent className="text-sm text-muted-foreground">
+                Low-cost, donation-supplied materials; volunteers and student partners (UF, Santa Fe, HSHT) provide labor and skills; micro-grants or internal funds cover critical participant needs.
               </CardContent>
             </Card>
           </div>
+        </ContentSection>
+
+        <div className="border-t border-border my-10" />
+
+        <ContentSection title="Community Entry & Outreach" id="outreach">
+          <Card>
+            <CardHeader>
+              <div className="flex items-center gap-3">
+                <Megaphone className="h-5 w-5 text-emerald-600" />
+                <CardTitle>Outreach Strategies</CardTitle>
+              </div>
+            </CardHeader>
+            <CardContent className="space-y-4 text-muted-foreground leading-relaxed">
+              <p>
+                Entry is built on consistent community involvement:
+              </p>
+              <ul className="space-y-2">
+                <li className="flex items-start gap-2">
+                  <span className="text-emerald-600">•</span>
+                  Attending events, seminars, and neighborhood outreach
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-emerald-600">•</span>
+                  Social media and word-of-mouth promotion
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-emerald-600">•</span>
+                  Co-hosting with trusted community partners
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-emerald-600">•</span>
+                  In-person presence and partnership networks to recruit and maintain participation
+                </li>
+              </ul>
+            </CardContent>
+          </Card>
         </ContentSection>
       </div>
     </div>

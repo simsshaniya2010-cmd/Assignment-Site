@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Community Wellness & Independence — Project Site</title>
+  <meta name="description" content="Semester project: Community Wellness & Independence program plan for people seeking independence in North Central Florida." />
+  <style>
+    :root{
+      --max-w:980px;
+      --bg:#ffffff; --text:#111; --muted:#556; --accent:#0a7d5f;
+      --card:#fbfffb;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial;color:var(--text);background:var(--bg);line-height:1.55}
+    .wrap{max-width:var(--max-w);margin:22px auto;padding:20px}
+    header{display:flex;gap:16px;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#29a07a);color:white;display:flex;align-items:center;justify-content:center;font-weight:700}
+    h1{font-size:1.25rem;margin:0}
+    .lead{color:var(--muted);font-size:0.95rem;margin:4px 0 0}
+    nav{display:flex;gap:10px}
+    nav a{color:var(--muted);text-decoration:none;padding:8px 10px;border-radius:8px}
+    nav a.active, nav a:hover{background:#f0fffa;color:var(--text)}
+    main{margin-top:18px}
+    section{background:var(--card);padding:18px;border-radius:10px;margin-bottom:14px;border:1px solid #eef}
+    h2{color:var(--accent);margin-top:0}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:16px}
+    .panel{background:#fff;padding:12px;border-radius:8px;border:1px solid #eef}
+    ul{margin:8px 0 8px 18px}
+    .muted{color:var(--muted)}
+    .callout{background:#fff9e9;border-left:4px solid #f59;padding:12px;border-radius:6px}
+    footer{font-size:0.9rem;color:var(--muted);text-align:center;margin-top:18px}
+    @media (max-width:880px){.grid{grid-template-columns:1fr}nav{display:none}.logo{width:48px;height:48px}}
+    a:focus{outline:3px solid rgba(10,125,95,0.18);outline-offset:2px}
+    label{font-size:0.9rem}
+    input,textarea,button{font:inherit;padding:8px;border-radius:6px;border:1px solid #ddd}
+    button{background:var(--accent);color:#fff;border:0;cursor:pointer}
+    .citation{font-size:0.88rem;color:var(--muted);margin-top:10px}
+    .small{font-size:0.92rem;color:var(--muted)}
+    .policy{background:#f6fffb;border-left:4px solid var(--accent);padding:10px;border-radius:6px}
+  </style>
+</head>
+<body>
+  <div class="wrap" role="main">
+    <header>
+      <div class="brand" aria-hidden="false">
+        <div class="logo" aria-hidden="true">CW</div>
+        <div>
+          <h1>Community Wellness & Independence — Project</h1>
+          <p class="lead">Class project: program plan for people seeking independence in North Central Florida. Prepared by: [Your Name]</p>
+        </div>
+      </div>
+
+      <div>
+        <nav aria-label="Primary navigation" role="navigation">
+          <a href="#home" class="active">Home</a>
+          <a href="#needs">Needs & Assets</a>
+          <a href="#program">Program & Engagement</a>
+          <a href="#empower">Empowerment & Eval</a>
+          <a href="#policy">Policy</a>
+          <a href="#references">References</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- 1: Home / Community Overview -->
+      <section id="home" aria-labelledby="home-heading">
+        <h2 id="home-heading">1. Home — Community Overview</h2>
+        <div class="grid">
+          <div>
+            <p><strong>Community definition:</strong> The population served includes people with disabilities and people without disabilities who seek support for independence, employment, life skills, or resource navigation across North Central Florida. This community is defined by shared needs for independence, access, and connections to services.</p>
+
+            <h3>Who is included / not included</h3>
+            <p class="muted"><strong>Included:</strong> People with visible or invisible disabilities; residents seeking job support, housing or benefit navigation; youth transitioning from school to work; under- or unemployed individuals seeking stability.</p>
+            <p class="muted"><strong>Not included:</strong> People who already have sufficient independence resources and are not seeking support; those needing acute medical or long-term residential care (CIL is non-residential).</p>
+
+            <p class="citation">In-text citation examples (site sources you provided): (Center for Independent Living of North Central Florida [CILNCF], n.d.; FindHelp, n.d.; The Philanthropy Hub, n.d.).</p>
+          </div>
+
+          <aside class="panel" aria-label="Quick facts">
+            <strong>Quick facts</strong>
+            <ul>
+              <li>Mission: Empower people to achieve goals for independence.</li>
+              <li>Structure: Consumer-controlled, non-residential 501(c)(3) organization serving 16 counties.</li>
+              <li>Programs: Independent Living Skills, equipment closet, travel training, employment support, Community Wellness Wednesdays.</li>
+            </ul>
+            <p class="small">Content for this page is based only on project notes and partner lists you provided.</p>
+          </aside>
+        </div>
+      </section>
+
+      <!-- 2: Needs & Assets -->
+      <section id="needs" aria-labelledby="needs-heading">
+        <h2 id="needs-heading">2. Needs of the Community</h2>
+        <div class="grid">
+          <div>
+            <h3>Primary needs</h3>
+            <ul>
+              <li>Employment and job-readiness support (resumes, interview prep, job retention).</li>
+              <li>Daily living & independence skills (budgeting, time management, self-advocacy).</li>
+              <li>Accessible transportation and paratransit screening support.</li>
+              <li>Durable medical equipment and home accessibility (ramps, mobility aids).</li>
+              <li>Technology access and digital literacy for applications, telehealth, and job searches.</li>
+              <li>Mental wellness supports to address isolation and stress.</li>
+            </ul>
+
+            <h3>How needs were identified</h3>
+            <p>These needs reflect: observations from program planning and volunteering (Community Wellness Wednesdays), recurring consumer requests, reliance on donated materials, staff/peer feedback, and partner referrals. Your experience designing weekly programs that address one established need at a time directly informed this list.</p>
+
+            <h3>Environmental & resource barriers</h3>
+            <ul>
+              <li>Chronic underfunding — programs rely on grants, donations, and fundraisers; staff/interns sometimes purchase supplies personally.</li>
+              <li>Large geographic area (16 counties) increases transportation and access challenges.</li>
+              <li>Limited local, consistent access to interpreters, adaptive tech, or reliable DME supply.</li>
+            </ul>
+          </div>
+
+          <aside class="panel" aria-label="Assets">
+            <strong>Community & organizational assets</strong>
+            <ul>
+              <li>Consumer-driven staff and board with lived experience.</li>
+              <li>Long-standing regional credibility (43 years serving the area).</li>
+              <li>Partnerships with UF, Santa Fe College, Division of Blind Services, The Able Trust, local counties and high schools.</li>
+              <li>Durable Medical Equipment closet and volunteer ramp teams.</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <!-- 3: Program & Engagement -->
+      <section id="program" aria-labelledby="program-heading">
+        <h2 id="program-heading">3. Health Issue & Program Plan</h2>
+
+        <h3>Project focus</h3>
+        <p>The project focuses on <strong>building independence wellness and life skills</strong> through short, structured programs that target one need per week — the same model used in Community Wellness Wednesdays (e.g., habit-building activities, independent living skill sessions, employment readiness topics).</p>
+
+        <h3>Program model — Community Wellness Wednesdays (CW Wednesdays)</h3>
+        <ul>
+          <li><strong>Design principle:</strong> One specific, established need per session so participants know what to expect and remain comfortable and engaged.</li>
+          <li><strong>Core activities:</strong> Wheel of Habits, Team Relay (adapted), Habit Mapping, Human Board Game — each adaptable to different ability levels.</li>
+          <li><strong>Accessibility:</strong> ASL interpretation, plain language materials, large print, and multiple engagement options (verbal, visual, tactile).</li>
+          <li><strong>Resource approach:</strong> Low-cost, donation-supplied materials; volunteers and student partners (UF, Santa Fe, HSHT) provide labor and skills; micro-grants or internal funds cover critical participant needs.</li>
+        </ul>
+
+        <h3>Community entry & outreach</h3>
+        <p>Entry is built on consistent community involvement: attending events, seminars, and neighborhood outreach; social media and word-of-mouth promotion; and co-hosting with trusted community partners. You use in-person presence and partnership networks to recruit and maintain participation.</p>
+      </section>
+
+      <!-- 4: Empowerment, Cultural Humility & Evaluation -->
+      <section id="empower" aria-labelledby="empower-heading">
+        <h2 id="empower-heading">4. Empowerment, Cultural Humility & Evaluation</h2>
+
+        <h3>Empowerment strategies</h3>
+        <ul>
+          <li>Participatory planning: participants and peer leaders help set weekly topics and priorities.</li>
+          <li>Skill-building focus: activities teach practical independence skills (e.g., applying for jobs, travel training, self-advocacy).</li>
+          <li>Peer navigation: train participants as peer navigators to support outreach and follow-up.</li>
+        </ul>
+
+        <h3>Cultural humility & staffing</h3>
+        <p>CIL requires cultural humility modules for interns and recruits staff with lived experience; these practices shape respectful programming and stronger trust with community members.</p>
+
+        <h3>Evaluation & feedback</h3>
+        <p>Measures you use (or would use):</p>
+        <ul>
+          <li>Participation counts and attendance tracking.</li>
+          <li>Short, accessible participant surveys and conversational feedback.</li>
+          <li>Qualitative debriefs with peer leaders and partner organizations.</li>
+          <li>Process metrics (materials used, volunteer hours, intake-to-service time).</li>
+        </ul>
+
+        <div class="callout" role="note"><strong>Important:</strong> All evaluation instruments are adapted for accessibility (phone intake, large print, or ASL as needed).</div>
+      </section>
+
+      <!-- 5: Policy Section -->
+      <section id="policy" aria-labelledby="policy-heading">
+        <h2 id="policy-heading">5. Policy Proposals (Florida) — Selected</h2>
+        <p class="muted">These two policies were chosen to directly address barriers you described: transportation and access to steady outreach / programming.</p>
+
+        <div class="policy" aria-labelledby="cnisa">
+          <h3 id="cnisa">Policy: Florida Community Navigation & Independence Support Act (CNISA)</h3>
+          <p><strong>Summary:</strong> State-funded Independence Navigators based at CILs, an interagency referral response system, micro-grants for immediate independence barriers ($250–$1,000), and targeted incentives for employers and landlords partnering with CILs.</p>
+          <p><strong>How it helps:</strong> Speeds navigation of services, reduces small financial barriers that block employment or participation, and strengthens the CIL role as a liaison for anyone seeking independence.</p>
+          <p><strong>Pros:</strong> Immediate problem-solving capacity; increases retention in employment and services; helps rural residents with application/transportation costs.</p>
+          <p><strong>Cons:</strong> Requires state funding and administrative oversight; vulnerable to budget cuts.</p>
+          <p class="small"><strong>Feasibility:</strong> Moderate — strong local buy-in likely; state budget realities are the main obstacle.</p>
+        </div>
+
+        <div class="policy" style="margin-top:12px" aria-labelledby="soaep">
+          <h3 id="soaep">Policy: Florida Social Outreach & Access Expansion Policy (SOAEP)</h3>
+          <p><strong>Summary:</strong> State-funded outreach grants for CILs, required distribution points in public agencies, an annual Community Independence Expo, and small social-media outreach grants to promote services.</p>
+          <p><strong>How it helps:</strong> Regularizes outreach so residents actually learn about services; builds trust through repeated presence (events, social media, public distribution points).</p>
+          <p><strong>Pros:</strong> Improves awareness, increases program participation, and strengthens partner engagement.</p>
+          <p><strong>Cons:</strong> Requires sustained funding and coordination across state/local sites.</p>
+          <p class="small"><strong>Feasibility:</strong> Moderate — more likely if paired with workforce and health initiatives.</p>
+        </div>
+      </section>
+
+      <!-- compact contact & references -->
+      <section id="references" aria-labelledby="references-heading">
+        <h2 id="references-heading">References & Contact</h2>
+        <div class="grid">
+          <div>
+            <h3>Contact (replace before publishing)</h3>
+            <p><strong>[Your Name]</strong><br>Email: your.email@example.com</p>
+
+            <h3>References (sources you provided)</h3>
+            <p class="small">Center for Independent Living of North Central Florida. (n.d.). Organization materials and program notes used in this project. (CILNCF, n.d.)</p>
+            <p class="small">FindHelp profile for CILNCF. (n.d.). Retrieved from: https://www.findhelp.org/provider/center-for-independent-living-of-north-central-florida-(cilncf)--ocala-fl/5867080784019456?postal=32601 (FindHelp, n.d.)</p>
+            <p class="small">The Philanthropy Hub — CILNCF listing. (n.d.). Retrieved from: https://www.thephilanthropyhub.org/organizations/center-for-independent-living-of-north-central-florida (The Philanthropy Hub, n.d.)</p>
+            <p class="muted">All page content and program details were created from project notes, direct observations, and partner lists you provided; nothing else was added from other conversations or external sources.</p>
+          </div>
+
+          <aside class="panel" aria-label="Send a message">
+            <strong>Send a short message</strong>
+            <form onsubmit="alert('Static demo: replace with a working endpoint before publishing.'); return false;">
+              <label for="name">Name (optional)</label>
+              <input id="name" name="name" placeholder="Your name" />
+              <label for="msg">Message</label>
+              <textarea id="msg" name="msg" rows="4" placeholder="Question or feedback"></textarea>
+              <div style="margin-top:8px"><button type="submit">Send</button></div>
+            </form>
+            <p class="small" style="margin-top:10px">Tip: replace this demo form with a mailto: link or a simple backend endpoint for a live site.</p>
+          </aside>
+        </div>
+      </section>
+
+      <footer>
+        <p class="muted">Project prepared for class. Replace placeholders and add any instructor-required reflections before submission. © [Your Name]</p>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

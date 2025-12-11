@@ -9,7 +9,7 @@ const navItems = [
   { href: "/health-program", label: "Program" },
   { href: "/empowerment", label: "Empowerment" },
   { href: "/policy", label: "Policy" },
-  { href: "/contact", label: "Contact" },
+  { href: "/contact", label: "References" },
 ];
 
 export default function Navigation() {
@@ -22,12 +22,12 @@ export default function Navigation() {
         <div className="flex items-center justify-between gap-4 h-16">
           <Link href="/">
             <div className="flex items-center gap-3" data-testid="link-logo">
-              <div className="w-10 h-10 rounded-md bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white font-bold text-lg">
-                C
+              <div className="w-10 h-10 rounded-md bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white font-bold text-sm">
+                CW
               </div>
               <div className="hidden sm:block">
-                <span className="font-semibold text-sm">CILNCF Internship</span>
-                <p className="text-xs text-muted-foreground">Community Health Project</p>
+                <span className="font-semibold text-sm">Community Wellness</span>
+                <p className="text-xs text-muted-foreground">Independence Project</p>
               </div>
             </div>
           </Link>
